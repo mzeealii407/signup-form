@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+.form-box{
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0,0,0.15);
+    text-align: center;
+}
+.form-box h2{
+    margin-bottom: 20px;
+    color: #333;
+}
+.input-box{
+    position: relative;
+    margin-bottom: 15px;
+}
+.input-box i{
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #666;
+}
+.input-box input{
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+.input-box input:focus{
+    border-color: #6a11cb;
+}
+.btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 15px;
+
+}
+.btn:hover{
+    background: linear-gradient(135deg,#2575fc, #6a11cb);
+}
+.divider{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 15px 0;
+}
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+.divider span{
+    margin: 0 10px;
+    color: #666;
+    font-size: 14px;
+}
+.social-login{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.social-login button{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.google{
+    background: #6615CD;
+    color: #333;
+    border: 1px solid #ccc;
+}
+.google:hover{
+    background: #f1f1f1;
+}
+.facebook{
+    background: #3b5998;
+    color: #fff;
+}
+.facebook:hover{
+    background: #2d4363;
+}
+@media (max-width: 500px) {
+    .form-box{
+        padding: 20px;
+    }
+    .social-login{
+        flex-direction: column;
+    }
+}
+
+    
+
+
+
+
+
+
+
+
